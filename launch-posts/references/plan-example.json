@@ -1,0 +1,9 @@
+{
+  "title": "Launch plan",
+  "intro": "Two posts. Nothing has been posted. The dates are a judgement.",
+  "before": ["Check that your employer is fine with side projects and posts about them.", "Read each post aloud and change what does not sound like you."],
+  "posts": {
+    "1-overview": { "when": "Tuesday 5 January", "note": "Goes first, so it can be pinned.", "alt": "What the picture shows, in one sentence." }
+  },
+  "replies": [{ "when": "Is it used in production?", "say": "Not that I know of. It is new. That is why I am asking people to try it." }]
+}
