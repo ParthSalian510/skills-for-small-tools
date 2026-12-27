@@ -21,7 +21,9 @@ export async function open(browser, url, [width, height] = SIZES.computer, { set
   const loaded = new Promise((ok) => tab.on("Page.loadEventFired", ok));
   const went = await tab.send("Page.navigate", { url });
   if (went.errorText) throw new Error(`Could not open ${url}: ${went.errorText}`);
-  await Promise.race([loaded, wait(20_000)]);
+  let late;
+  await Promise.race([loaded, new Promise((ok) => { late = setTimeout(ok, 20_000); })]);
+  clearTimeout(late);
   await wait(settle);
   if (status >= 400) throw new Error(`${url} answered ${status}`);
 
