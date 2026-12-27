@@ -12,3 +12,4 @@ Each of these happened while shipping four projects.
 | Every task said "want to do this one?", but the owner preferred to build it | Ask the owner first which tasks are really on offer |
 | A test number looked good on made-up data only | Say it is a simulation beside the number, not further down |
 | Asking for feedback on "your network" sounded like asking for private details | Ask only for what the tool got wrong, and say what not to send |
+| A skill scored better than nothing, but the logs showed that it was never opened | Check that the thing you measure was really used before counting its result |

@@ -1,6 +1,6 @@
 ---
 name: launch-posts
-description: Write honest launch posts for projects on LinkedIn or similar sites, with pictures of the real product, a posting calendar and ready replies, all on one local page with copy buttons. Lists every number and strong claim so it can be checked. Use when someone wants to announce, showcase or promote a project, tool or portfolio, plan a series of posts, act as their social media manager, or prepare answers to likely comments. Drafts only, never posts.
+description: Write honest launch posts for projects on LinkedIn or similar sites, with pictures of the real product, a posting calendar and ready replies, all on one local page with copy buttons. Lists every number and strong claim so it can be checked. Use for even one short post, and when someone wants to announce, showcase or promote a project, tool or portfolio, plan a series of posts, act as their social media manager, or prepare answers to likely comments. Drafts only, never posts.
 ---
 
 # Launch posts
