@@ -14,3 +14,4 @@ Each of these happened. Add new ones as: what we saw, what it really was, what t
 | No picture came back from a heavy 3D page | Three copies were open at once | Open one size at a time |
 | A moving page gave a different answer each run | Things that never stop were measured by chance | Hold the page still, or say it was not measured |
 | "Nothing wrong" on a page with real gaps | The checker skipped things without saying so | A check must list what it did not check |
+| Two of five checks said "right", and all five ended within seconds | Nothing had run: a sign-in had expired. "Nothing happened" was the expected answer for those two | Make each check prove that the thing ran before judging its answer |
