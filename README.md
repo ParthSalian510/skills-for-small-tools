@@ -31,4 +31,6 @@ These are small numbers: 3 or 4 runs a side, and the people who wrote the skills
 
 Not tried: a real phone, Safari, Firefox, or anyone outside using them.
 
+**Something went wrong, or you have an idea?** [Tell me](CONTRIBUTING.md). No code needed.
+
 Built with Claude. [Apache-2.0](LICENSE)
